@@ -1,0 +1,8 @@
+﻿# Never upload these, anywhere in the repo
+node_modules/
+.next/
+.venv/
+__pycache__/
+.env
+.env.*
+!.env.example
